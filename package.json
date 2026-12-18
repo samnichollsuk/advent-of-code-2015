@@ -1,0 +1,26 @@
+{
+  "name": "advent-of-code-2015",
+  "version": "1.0.0",
+  "description": "Advent of Code 2015 solutions in TypeScript",
+  "scripts": {
+    "new": "bun scripts/new-day.ts",
+    "solve": "bun scripts/solve.ts",
+    "test": "bun test",
+    "test:watch": "bun test --watch",
+    "typecheck": "tsc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samnichollsuk/advent-of-code-2015.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/samnichollsuk/advent-of-code-2015/issues"
+  },
+  "homepage": "https://github.com/samnichollsuk/advent-of-code-2015#readme",
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "^7.1.2"
+  },
+  "private": true
+}
