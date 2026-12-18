@@ -38,13 +38,16 @@ writeFileSync(
   `import { describe, expect, it } from "bun:test";
 import { part1, part2 } from "./solution.ts";
 
+const input = await Bun.file(\`\${import.meta.dir}/input.txt\`).text();
+
+// Once you have an answer, change it.todo to it and replace 0 with the answer.
 describe("${name}", () => {
-  describe("part 1", () => {
-    it.todo("solves the examples");
+  it.todo("part 1", () => {
+    expect(part1(input)).toBe(0);
   });
 
-  describe("part 2", () => {
-    it.todo("solves the examples");
+  it.todo("part 2", () => {
+    expect(part2(input)).toBe(0);
   });
 });
 `,
